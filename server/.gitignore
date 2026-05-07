@@ -1,0 +1,9 @@
+# server/.gitignore
+node_modules/
+.env
+uploads/
+
+# client/.gitignore  
+node_modules/
+.env
+build/
